@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Learning handout: Student A</title>
+<style>
+  @page { size: A4; margin: 10mm; }
+  * { box-sizing: border-box; }
+  body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    color: #1d1d1f;
+    font-size: 9pt;
+    line-height: 1.25;
+    max-width: 780px;
+    margin: 0 auto;
+    padding: 18px;
+  }
+  header {
+    border-bottom: 3px solid #1f5c99;
+    padding-bottom: 8px;
+    margin-bottom: 12px;
+  }
+  h1 { font-size: 16pt; margin: 0 0 2px; color: #1f5c99; }
+  .meta { font-size: 9.5pt; color: #555; }
+  h2 {
+    font-size: 10.5pt;
+    color: #1f5c99;
+    margin: 9px 0 4px;
+    border-left: 4px solid #1f5c99;
+    padding-left: 6px;
+  }
+  p { margin: 4px 0 6px; }
+  ol, ul { margin: 4px 0 6px 18px; padding: 0; }
+  li { margin-bottom: 3px; }
+  .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+  .box {
+    border: 1px solid #c9d6e3;
+    border-radius: 6px;
+    padding: 5px 8px;
+    background: #f5f9fc;
+  }
+  .box h3 { font-size: 10.5pt; margin: 0 0 4px; color: #1f5c99; }
+  .rule {
+    background: #fff8e1;
+    border-left: 4px solid #f0a500;
+    padding: 6px 10px;
+    margin: 6px 0;
+  }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 9.5pt;
+    margin-top: 4px;
+  }
+  th, td {
+    border: 1px solid #c9d6e3;
+    padding: 4px 6px;
+    vertical-align: top;
+    text-align: left;
+  }
+  th { background: #1f5c99; color: #fff; }
+  .math { font-family: "Cambria Math", "Times New Roman", serif; }
+  .footer { font-size: 9pt; color: #555; margin-top: 10px; }
+  @media print {
+    body { padding: 0; font-size: 10pt; }
+    h2 { break-after: avoid; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>Your learning handout: Algebra, Calculus, Statistics and Probability</h1>
+  <div class="meta">Student: Student A &nbsp;|&nbsp; Diploma in Technology &nbsp;|&nbsp; DUM10052 Computer Mathematics</div>
+</header>
+
+<h2>1. What you did well</h2>
+<ul>
+  <li>You simplified expressions correctly at the start (for example, 5x + 3 − 2x + 7 = 3x + 10).</li>
+  <li>You know that the derivative of sin x is −cos x.</li>
+  <li>Your frequency table layout is correct: cumulative frequencies, midpoints and Σf were all right.</li>
+  <li>You classified continuous and discrete data correctly.</li>
+  <li>You attempted every question, so we can see exactly where to help you.</li>
+</ul>
+
+<h2>2. Your three priorities</h2>
+<div class="grid">
+  <div class="box">
+    <h3>Priority 1: Negative signs</h3>
+    <p>When you subtract a bracket, change the sign of <b>every</b> term inside it.</p>
+    <p class="math">(8x + 6) − (3x + 2) = 8x + 6 − 3x − 2 = 5x + 4</p>
+    <p>Check: put x = 1 into both sides. 14 − 5 = 9 and 5 + 4 = 9.</p>
+  </div>
+  <div class="box">
+    <h3>Priority 2: Calculus rules</h3>
+    <p><b>Derivative:</b> bring the power down, reduce the power by 1, then multiply by the derivative of what is inside a bracket.</p>
+    <p><b>Integral:</b> add 1 to the power, divide by the new power, then add +C. Definite integrals (with limits) have no +C.</p>
+    <p class="math">y = 3x² + 4x − 5 → dy/dx = 6x + 4</p>
+  </div>
+  <div class="box">
+    <h3>Priority 3: Probability and statistics</h3>
+    <p>A probability is a fraction of the outcomes, not a count.</p>
+    <p>A fair die, even number: 3 out of 6, so P = 3/6 = 1/2.</p>
+    <p>Grouped mean: divide the total of fx by the total of f, not by 49 or any other number.</p>
+  </div>
+  <div class="box">
+    <h3>Priority 4: Factorising</h3>
+    <p>For x² + 7x + 12, find two numbers that multiply to 12 and add to 7: 3 and 4.</p>
+    <p class="math">x² + 7x + 12 = (x + 3)(x + 4)</p>
+    <p>Do not add +c to a factorising answer. That belongs to integration only.</p>
+  </div>
+</div>
+
+<h2>3. Your rules for every question</h2>
+<div class="rule">
+  <b>Write every step.</b> Do not skip a line. &nbsp; <b>Check your answer</b> by putting it back into the original question. &nbsp; <b>Read the sign</b> before and after each move.
+</div>
+
+<h2>4. Five-session homework plan (about 25 minutes each)</h2>
+<table>
+  <tr><th style="width:8%">Day</th><th style="width:22%">Focus</th><th>Tasks</th><th style="width:26%">Check</th></tr>
+  <tr>
+    <td>1</td>
+    <td>Negatives and subtraction</td>
+    <td>
+      (7x + 2) − (4x + 5) &nbsp;·&nbsp; 4x − (2x − 7) &nbsp;·&nbsp; (5x − 1) − (2x − 6)<br>
+      4x − 5 = 15 &nbsp;·&nbsp; 3x − 7 = 8 &nbsp;·&nbsp; 2x + 9 = 1
+    </td>
+    <td>Substitute your answer into the equation</td>
+  </tr>
+  <tr>
+    <td>2</td>
+    <td>Brackets and products</td>
+    <td>
+      2(3x + 4) − 5 &nbsp;·&nbsp; 4(x − 3) + 2x<br>
+      (x + 2)(x + 5) &nbsp;·&nbsp; (2x − 1)(x + 3)
+    </td>
+    <td>Put x = 1 into the original and the expanded form</td>
+  </tr>
+  <tr>
+    <td>3</td>
+    <td>Differentiation</td>
+    <td>
+      y = 5x² − 3x + 1 &nbsp;·&nbsp; y = sin 2x<br>
+      y = 2 sin(3x + 2) &nbsp;·&nbsp; y = cos 3x
+    </td>
+    <td>Show the power rule and chain rule step by step</td>
+  </tr>
+  <tr>
+    <td>4</td>
+    <td>Integration</td>
+    <td>
+      ∫ 4x³ dx &nbsp;·&nbsp; ∫ (3x² + 2) dx &nbsp;·&nbsp; ∫ (x² − 2) dx<br>
+      Definite: ∫₁³ 2x dx &nbsp;·&nbsp; ∫₀² x dx
+    </td>
+    <td>Differentiate your answer. Did you get the original?</td>
+  </tr>
+  <tr>
+    <td>5</td>
+    <td>Factorising and probability</td>
+    <td>
+      x² + 10x + 24 &nbsp;·&nbsp; x² − x − 6 &nbsp;·&nbsp; 4y² − 9 &nbsp;·&nbsp; 100a² − 49b²<br>
+      Fair die: P(odd), P(number greater than 4)
+    </td>
+    <td>Expand your factors. Write probabilities as fractions.</td>
+  </tr>
+</table>
+
+<h2>5. Before the next lesson</h2>
+<ul>
+  <li>Bring your Day 1 and Day 3 work. We will check the first three problems together.</li>
+  <li>Be ready for a short 10-question check. You need 7 out of 10 to pass.</li>
+  <li>If you are unsure about a step, write down exactly where you got stuck. Your teacher will help you from there.</li>
+</ul>
+
+<div class="footer">
+  Ask your teacher for the answers to check your work. Your teacher will use the answer key, which is kept separately.
+</div>
+
+</body>
+</html>
